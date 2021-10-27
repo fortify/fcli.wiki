@@ -1,12 +1,4 @@
-# Fortify CLI
-
-## Introduction
-
-Build secure software fast with [Fortify](https://www.microfocus.com/en-us/solutions/application-security). Fortify offers end-to-end application security solutions with the flexibility of testing on-premises and on-demand to scale and cover the entire software development lifecycle.  With Fortify, find security issues early and fix at the speed of DevOps. 
-
-Fortify CLI is currently in an early development stage, functioning as a prototype of what such a unified Fortify CLI could look like. At the moment it hardly provides any real functionality, and everything you see is subject to change at any time. We may even decide to never release this to the general public. 
-
-## Roadmap
+# Roadmap
 Below are a list of features that we're working towards developing for the first major release:
 * :white_large_square: Finalization of the cli command structure/hierarchy
   * -
