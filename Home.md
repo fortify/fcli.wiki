@@ -6,4 +6,4 @@ Fortify CLI is currently in an early development stage, functioning as a prototy
 
 
 # Current fcli command tree structure
-![fcli command structure](https://i.imgur.com/nKBER2j.png)
+![fcli - product object verb](https://user-images.githubusercontent.com/5297545/190900712-dab10df4-f46b-4b58-913d-98c9476ac9e6.png)
