@@ -1,2 +1,3 @@
 # Work in progress...
-Ultimately this page will contain information on all the different commands, sub-commands, and options available with fcli.
+For the latest fcli usage documentation, see the following link: https://fortify-ps.github.io/fcli/
+
