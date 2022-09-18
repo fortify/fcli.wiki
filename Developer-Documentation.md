@@ -7,6 +7,7 @@ The following sections provide information that may be useful for developers of 
 Following is a list of the main frameworks and technologies in use:
 * [picocli](https://picocli.info/): Process command line options, generate usage information, ...
 * [Micronaut](https://micronaut.io/): Dependency injection, features for GraalVM native image generation
+* [Unirest](http://kong.github.io/unirest-java/): A lightweight HTTP client library.
 * [Jackson](https://github.com/FasterXML/jackson): Parse and generate data in JSON and other formats
 * [GraalVM](https://www.graalvm.org/): Generate native images (native executables)
 
