@@ -64,6 +64,9 @@ This does have a couple of consequences:
     * Classes being serialized or de-serialized unintentionally force reflective access. For example, de-serializing some JSON property that corresponds to a `final` field will work fine on a JVM (despite being defined as `final`, the property can still be set through reflection), but will fail in a native image
     * De-serializing properties for which no setter exists may fail. In particular, if data classes define   getters without corresponding setters (for example to access nested or calculated data), then by default Jackson will serialize the data returned by these methods but will fail to deserialize that data in a native image because no setter exists; see [Jackson deserialization failing](https://github.com/micronaut-projects/micronaut-core/discussions/6393) for an example. The solution is to not serialize the data returned by those methods in the first place by using the `@JsonIgnore` annotation on those getters.
 
+#### Messages and i18n
+All fcli help information and most messages from fcli are stored in resource bundles. It is also through those resource bundles and a bit of configuration with GraalVM, that fcli also supports i18n.  
+
 ### Gradle Wrapper
 
 It is strongly recommended to build this project using the included Gradle Wrapper scripts; using other Gradle versions may result in build errors and other issues.
