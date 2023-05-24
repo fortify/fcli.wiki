@@ -1,3 +1,3 @@
-# Work in progress...
-For the latest fcli usage documentation, see the following link: https://fortify-ps.github.io/fcli/
+# Generated User Documentation
+For the latest fcli usage documentation, see the following link: [https://fortify.github.io/fcli/](https://fortify.github.io/fcli/)
 
